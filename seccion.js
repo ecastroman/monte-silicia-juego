@@ -18,7 +18,7 @@
     function p(estilo,texto){ s.appendChild(crear("p","max-width:720px;margin:0 auto 12px;font-size:18px;line-height:1.5;"+estilo,texto)); }
     s.appendChild(crear("h1","color:#f8c630;font-size:36px;line-height:1.15;margin:0 0 8px","MONTE SILICIA: 32\u00a0BITS"));
     p("font-size:21px;margin-bottom:20px","Una aventura más allá de las páginas.");
-    var i=crear("img","display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:10px;cursor:pointer"); i.src=JUEGO+"portada.png"; i.width=1152; i.height=720; i.alt="Siete amigos frente a la fábrica abandonada de Industrias Silicia"; i.onclick=abrir; s.appendChild(i);
+    var i=crear("img","display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:10px;cursor:pointer"); i.src=JUEGO+"portada.png"; i.width=1152; i.height=720; i.alt="Zilu, Alan, Galo, Cloe, Emilia, Facu y vos frente a la fábrica abandonada de Industrias Silicia"; i.onclick=abrir; s.appendChild(i);
     var b=crear("button","display:inline-block;margin:22px 0 8px;border:0;background:#f26a21;color:#1e1208;font-weight:700;font-size:22px;line-height:1.2;padding:14px 36px;border-radius:8px;cursor:pointer","¡JUGÁ AHORA!"); b.type="button"; b.id="ms-jugar"; b.onclick=abrir; s.appendChild(b);
     p("font-size:15px;color:#b9c9c0;margin-bottom:28px","Versión beta · En la computadora o en el celular");
     p("font-size:21px;color:#f8c630","¡Bienvenidos a esta nueva aventura digital!");
