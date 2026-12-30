@@ -128,7 +128,7 @@
     function pedirTalleres(){ var m=document.getElementById("ho-texto"); if(m&&!m.value) m.value="Hola, quiero conocer los talleres creativos."; }
 
     var a=seccion("inicio","hero"), h=t(a,"div","h"), iz=t(h,"div"), ta=t(h,"div","tapas"); a.parentNode.insertBefore(img(raiz,SITIO+"MonteSilicia-aperturaCap05.webp","",1),a);
-    t(iz,"h1","","BIENVENIDOS A MONTE SILICIA"); t(iz,"p","baj","La aventura no termina en los libros."); t(iz,"p","","Una saga de aventuras, misterio y ciencia ficción que invita a explorar mundos desconocidos, descubrir secretos y convertirse en protagonista de historias extraordinarias."); saltar(ir(iz,"bot","DESCUBRÍ LOS LIBROS","#libros"));
+    t(iz,"h1","","BIENVENIDOS A MONTE SILICIA"); t(iz,"p","baj","El universo transmedia donde empiezan tus próximas pesadillas"); t(iz,"p","","Una saga de aventuras, misterio y ciencia ficción que invita a explorar mundos desconocidos, descubrir secretos y convertirse en protagonista de historias extraordinarias."); saltar(ir(iz,"bot","DESCUBRÍ LOS LIBROS","#libros"));
     img(ta,JUEGO+"docentes/tapa-1.jpg","Tapa de Monte Silicia y el sonido del misterio",1); img(ta,JUEGO+"docentes/tapa-2.jpg","Tapa de Monte Silicia 2: y el algoritmo telepático",1);
     var n=t(a,"nav","nov"); n.setAttribute("aria-label","Novedades");
     [["Nuevo","VIDEOJUEGO","/videojuego"],["Nuevo","ZONA DOCENTES","/zona-docentes"],["Nuevo","TALLERES CREATIVOS","#talleres"]].forEach(function(x){ var k=ir(n,"","",x[2]); t(k,"small","",x[0]); k.appendChild(document.createTextNode(x[1]+" →")); if(x[2][0]==="#") saltar(k); });
