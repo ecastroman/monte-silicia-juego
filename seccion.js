@@ -29,6 +29,7 @@
       e.id=k.id; e.maxLength=k.largo; if(k.tipo==="textarea") e.rows=5; else { e.type=k.mail?"email":"text"; e.autocomplete=k.auto||"off"; } if(k.falta) e.setAttribute("aria-required","true"); e.onfocus=function(){ captcha().catch(function(){}); }; return e;
     });
     t("p","font-size:14px;line-height:1.45;margin:0 0 16px;color:"+o.suave,o.aviso,f);
+    if(o.animo) t("p","font-size:16px;line-height:1.45;margin:0 0 16px;color:"+o.texto,o.animo,f);
     var b=t("button","border:0;background:"+o.fondoBoton+";color:"+o.textoBoton+";font-weight:700;font-size:19px;line-height:1.2;padding:13px 28px;border-radius:8px;cursor:pointer",o.boton,f); b.type="submit";
     var aviso=t("p","font-size:16px;line-height:1.45;margin:14px 0 0;color:"+o.alerta,"",f); aviso.setAttribute("role","status");
     var cv=t("div","margin-top:12px","",f);
@@ -60,7 +61,8 @@
     t("p","font-size:16px;line-height:1.5;margin:0 0 18px;color:#dfe6da","¿Qué fue lo que más te gustó? ¿Encontraste algún secreto? ¿Te quedaste trabado en alguna parte? ¿Descubriste algún error?");
     formulario(c,{ texto:"#fbf4e6", suave:"#b9c9c0", acento:"#f8c630", alerta:"#ffd9a0", borde:"#5d9a96", papel:"#fbf4e6", fondoBoton:"#f26a21", textoBoton:"#1e1208",
       origen:"Comentarios del videojuego", boton:"Enviar comentario", gracias:"¡Gracias! Tu comentario ya llegó. ¡Te leemos!",
-      aviso:"No escribas tu apellido, teléfono, dirección ni otros datos personales. Los comentarios los lee el equipo de Monte Silicia y no se publican en la web.",
+      animo:"¡No hace falta escribir mucho! Cualquier idea, descubrimiento o sugerencia es bienvenida.",
+      aviso:"Para cuidar tu privacidad, no compartas datos personales como tu apellido, teléfono o dirección. Tu comentario será leído por el equipo de Monte Silicia y no se publicará en la web.",
       campos:[{id:"ms-nombre-c",tipo:"input",rotulo:"Tu nombre o apodo (opcional)",largo:40,envia:"Nombre",vacio:"Sin nombre"},{id:"ms-texto-c",tipo:"textarea",rotulo:"Tu comentario o sugerencia",largo:2000,envia:"Mensaje",falta:"Escribí tu comentario antes de enviarlo."},{id:"ms-lugar-c",tipo:"input",rotulo:"¿Qué lugar de Monte Silicia te gustaría explorar en una próxima aventura? (opcional)",largo:200,envia:"Próxima aventura"}] });
     t("p","font-size:16px;line-height:1.5;margin:22px 0 0;color:#dfe6da","Tus comentarios y sugerencias nos ayudan a mejorar el juego y preparar nuevas aventuras.");
     t("p","font-size:18px;line-height:1.45;margin:10px 0 0;color:#f8c630","Monte Silicia sigue creciendo. ¡La próxima aventura puede empezar con tu idea!");
